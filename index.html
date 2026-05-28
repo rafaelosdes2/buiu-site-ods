@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ODS & Agronegócio Brasileiro</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500&family=Space+Mono:wght@700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-circle"></div>
+      <span class="loader-text">CARREGANDO</span>
+    </div>
+  </div>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="#hero" class="nav-logo">🌱 ODS &amp; AGRO</a>
+    <ul class="nav-links">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#ods-grid">Os 17 ODS</a></li>
+      <li><a href="#agronegocio">Agronegócio</a></li>
+      <li><a href="#dados">Dados</a></li>
+      <li><a href="#acoes">Ações</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle">☰</button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" id="mobileClose">✕</button>
+    <ul>
+      <li><a href="#sobre" class="mobile-link">Sobre</a></li>
+      <li><a href="#ods-grid" class="mobile-link">Os 17 ODS</a></li>
+      <li><a href="#agronegocio" class="mobile-link">Agronegócio</a></li>
+      <li><a href="#dados" class="mobile-link">Dados</a></li>
+      <li><a href="#acoes" class="mobile-link">Ações</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-grain"></div>
+      <div class="hero-blob blob1"></div>
+      <div class="hero-blob blob2"></div>
+      <div class="hero-blob blob3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-eyebrow reveal">
+        <span class="eyebrow-line"></span>
+        <span>NAÇÕES UNIDAS · BRASIL · 2030</span>
+        <span class="eyebrow-line"></span>
+      </div>
+      <h1 class="hero-title reveal">
+        <span class="title-line">17 Objetivos</span>
+        <span class="title-line italic">de Desenvolvimento</span>
+        <span class="title-line">Sustentável</span>
+      </h1>
+      <p class="hero-sub reveal">O papel transformador do <strong>agronegócio brasileiro</strong> na construção de um futuro mais justo, próspero e sustentável para o planeta.</p>
+      <a href="#sobre" class="hero-cta reveal">Explorar <span class="cta-arrow">↓</span></a>
+    </div>
+    <div class="hero-counter reveal">
+      <div class="counter-item">
+        <span class="counter-num" data-target="17">0</span>
+        <span class="counter-label">ODS</span>
+      </div>
+      <div class="counter-item">
+        <span class="counter-num" data-target="169">0</span>
+        <span class="counter-label">Metas</span>
+      </div>
+      <div class="counter-item">
+        <span class="counter-num" data-target="193">0</span>
+        <span class="counter-label">Países</span>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-bar"></div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="sobre" id="sobre">
+    <div class="container">
+      <div class="sobre-grid">
+        <div class="sobre-text reveal-left">
+          <span class="section-tag">O QUE SÃO?</span>
+          <h2 class="section-title">Agenda 2030 da ONU</h2>
+          <p>Em setembro de 2015, líderes mundiais adotaram a <strong>Agenda 2030 para o Desenvolvimento Sustentável</strong> — um plano de ação global composto por 17 Objetivos de Desenvolvimento Sustentável (ODS) e 169 metas interconectadas.</p>
+          <p>O Brasil, como signatário, assumiu o compromisso de transformar sua economia e sociedade rumo à sustentabilidade. O <strong>agronegócio</strong>, que representa cerca de <em>24,8% do PIB nacional</em>, ocupa posição central nessa transformação.</p>
+        </div>
+        <div class="sobre-visual reveal-right">
+          <div class="visual-card">
+            <div class="vc-icon">🌍</div>
+            <div class="vc-text">
+              <strong>Visão Global</strong>
+              <span>Acabar com a pobreza, proteger o planeta e garantir paz e prosperidade até 2030</span>
+            </div>
+          </div>
+          <div class="visual-card accent">
+            <div class="vc-icon">🌾</div>
+            <div class="vc-text">
+              <strong>Brasil Agrícola</strong>
+              <span>3º maior exportador agrícola do mundo, com responsabilidade ambiental e social crescente</span>
+            </div>
+          </div>
+          <div class="visual-card">
+            <div class="vc-icon">🤝</div>
+            <div class="vc-text">
+              <strong>Parceria</strong>
+              <span>Setor privado, governo e sociedade civil unidos pelos mesmos objetivos</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ODS GRID -->
+  <section class="ods-section" id="ods-grid">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">OS 17 OBJETIVOS</span>
+        <h2 class="section-title">Clique para explorar cada ODS</h2>
+      </div>
+      <div class="ods-grid" id="odsGrid">
+        <!-- Gerado via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ODS MODAL -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="modal">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div class="modal-icon" id="modalIcon"></div>
+      <div class="modal-content">
+        <span class="modal-num" id="modalNum"></span>
+        <h3 class="modal-title" id="modalTitle"></h3>
+        <p class="modal-desc" id="modalDesc"></p>
+        <div class="modal-agro">
+          <span class="modal-agro-label">🌾 Conexão com o Agronegócio Brasileiro</span>
+          <p id="modalAgro"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- AGRONEGÓCIO -->
+  <section class="agronegocio" id="agronegocio">
+    <div class="agro-bg"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag white">PAPEL ESTRATÉGICO</span>
+        <h2 class="section-title white">O Agronegócio Brasileiro<br /><em>como agente de mudança</em></h2>
+      </div>
+      <div class="pillars-grid">
+        <div class="pillar reveal" data-delay="0">
+          <div class="pillar-icon">🌿</div>
+          <h3>Sustentabilidade Ambiental</h3>
+          <p>Adoção de práticas como plantio direto, integração lavoura-pecuária-floresta (ILPF), recuperação de pastagens degradadas e o Código Florestal Brasileiro garantem conservação com produção.</p>
+        </div>
+        <div class="pillar reveal" data-delay="100">
+          <div class="pillar-icon">🍽️</div>
+          <h3>Segurança Alimentar</h3>
+          <p>O Brasil alimenta mais de 1 bilhão de pessoas ao redor do mundo com exportações de soja, carne, cana-de-açúcar, café e grãos — contribuindo diretamente para o ODS 2 (Fome Zero).</p>
+        </div>
+        <div class="pillar reveal" data-delay="200">
+          <div class="pillar-icon">💼</div>
+          <h3>Geração de Emprego</h3>
+          <p>O setor emprega direta e indiretamente mais de 18 milhões de brasileiros, sendo vetor de redução de desigualdades no interior do país e cumprimento do ODS 8 (Trabalho Decente).</p>
+        </div>
+        <div class="pillar reveal" data-delay="300">
+          <div class="pillar-icon">🔬</div>
+          <h3>Inovação &amp; Tecnologia</h3>
+          <p>A Embrapa e startups do agtech brasileiro desenvolvem soluções que aumentam produtividade com menor pegada ambiental — conectando-se ao ODS 9 (Indústria, Inovação e Infraestrutura).</p>
+        </div>
+        <div class="pillar reveal" data-delay="400">
+          <div class="pillar-icon">☀️</div>
+          <h3>Energia Renovável</h3>
+          <p>O etanol de cana-de-açúcar e a bioeletricidade do bagaço colocam o Brasil na vanguarda das energias limpas, alinhando-se ao ODS 7 (Energia Limpa e Acessível).</p>
+        </div>
+        <div class="pillar reveal" data-delay="500">
+          <div class="pillar-icon">🌊</div>
+          <h3>Gestão Hídrica</h3>
+          <p>Programas de irrigação eficiente, preservação de nascentes e matas ciliares através do Programa ABC+ e outras iniciativas alinham o setor ao ODS 6 (Água Potável e Saneamento).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DADOS -->
+  <section class="dados" id="dados">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">NÚMEROS QUE IMPORTAM</span>
+        <h2 class="section-title">Brasil em dados</h2>
+      </div>
+      <div class="dados-grid">
+        <div class="dado-card reveal" data-delay="0">
+          <span class="dado-num" data-target="248" data-suffix="%">0%</span>
+          <span class="dado-label">do PIB nacional é representado pelo agronegócio</span>
+          <div class="dado-bar"><div class="dado-fill" style="width:0%" data-width="24.8%"></div></div>
+        </div>
+        <div class="dado-card reveal" data-delay="100">
+          <span class="dado-num" data-target="180" data-suffix="M/t">0</span>
+          <span class="dado-label">toneladas de grãos produzidas na safra 2023/24</span>
+          <div class="dado-bar"><div class="dado-fill" style="width:0%" data-width="72%"></div></div>
+        </div>
+        <div class="dado-card reveal" data-delay="200">
+          <span class="dado-num" data-target="66" data-suffix="%">0%</span>
+          <span class="dado-label">das exportações totais do Brasil vêm do agronegócio</span>
+          <div class="dado-bar"><div class="dado-fill" style="width:0%" data-width="66%"></div></div>
+        </div>
+        <div class="dado-card reveal" data-delay="300">
+          <span class="dado-num" data-target="66" data-suffix="M ha">0</span>
+          <span class="dado-label">hectares de vegetação nativa preservados em propriedades rurais (Código Florestal)</span>
+          <div class="dado-bar"><div class="dado-fill" style="width:0%" data-width="55%"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LINHA DO TEMPO -->
+  <section class="timeline-section" id="acoes">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">MARCOS HISTÓRICOS</span>
+        <h2 class="section-title">Trajetória do Brasil<br /><em>rumo a 2030</em></h2>
+      </div>
+      <div class="timeline">
+        <div class="tl-item reveal" data-side="left">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <span class="tl-year">2015</span>
+            <h4>Adoção da Agenda 2030</h4>
+            <p>O Brasil assina a Agenda 2030 na Assembleia Geral da ONU e inicia a internalização dos ODS nas políticas públicas nacionais.</p>
+          </div>
+        </div>
+        <div class="tl-item reveal" data-side="right">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <span class="tl-year">2016</span>
+            <h4>Comissão Nacional para os ODS</h4>
+            <p>Criação da Comissão Nacional para os ODS, articulando governo federal, estados, municípios e sociedade civil no monitoramento das metas.</p>
+          </div>
+        </div>
+        <div class="tl-item reveal" data-side="left">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <span class="tl-year">2020</span>
+            <h4>Programa ABC+</h4>
+            <p>Lançamento do Programa ABC+ (Agricultura de Baixa Emissão de Carbono), destinando R$ 35 bilhões para práticas agrícolas sustentáveis até 2030.</p>
+          </div>
+        </div>
+        <div class="tl-item reveal" data-side="right">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <span class="tl-year">2022</span>
+            <h4>Meta de Desmatamento Zero</h4>
+            <p>Compromisso público do setor agropecuário brasileiro com o desmatamento ilegal zero, alinhado ao ODS 15 (Vida Terrestre) e às demandas dos mercados internacionais.</p>
+          </div>
+        </div>
+        <div class="tl-item reveal" data-side="left">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <span class="tl-year">2023</span>
+            <h4>COP28 &amp; Compromissos Climáticos</h4>
+            <p>O Brasil assume protagonismo nas negociações climáticas globais, apresentando planos ambiciosos de redução de emissões no setor agropecuário até 2035.</p>
+          </div>
+        </div>
+        <div class="tl-item reveal" data-side="right">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <span class="tl-year">2030</span>
+            <h4>Horizonte das Metas</h4>
+            <p>Prazo final para o cumprimento das 169 metas da Agenda 2030. O agronegócio brasileiro busca ser referência global em produção sustentável de alimentos.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="footer-logo">🌱 ODS &amp; Agronegócio</span>
+          <p>Uma iniciativa educacional sobre o papel do agronegócio brasileiro nos 17 Objetivos de Desenvolvimento Sustentável da ONU.</p>
+        </div>
+        <div class="footer-links">
+          <h5>Referências</h5>
+          <ul>
+            <li><a href="https://brasil.un.org/pt-br/sdgs" target="_blank">ODS Brasil — ONU</a></li>
+            <li><a href="https://www.cna.com.br" target="_blank">CNA Brasil</a></li>
+            <li><a href="https://www.embrapa.br" target="_blank">Embrapa</a></li>
+            <li><a href="https://www.mapa.gov.br" target="_blank">MAPA</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h5>Seções</h5>
+          <ul>
+            <li><a href="#sobre">Agenda 2030</a></li>
+            <li><a href="#ods-grid">Os 17 ODS</a></li>
+            <li><a href="#agronegocio">Agronegócio</a></li>
+            <li><a href="#dados">Dados &amp; Números</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2024 · Conteúdo educacional sobre ODS e Agronegócio Brasileiro</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
